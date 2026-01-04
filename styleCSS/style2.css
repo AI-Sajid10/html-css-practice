@@ -1,0 +1,45 @@
+h1{
+    text-align: center;
+    color: darkcyan;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    font-weight: 800;
+    background-color: lightgray;
+    margin: 20px;
+    padding: 20px;
+}
+p{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: lightseagreen;
+    margin: 20px;
+    width: 50%;
+    padding: 10px;
+    text-align: justify;
+}
+.p1{
+    background-color: coral;
+    color: white;
+}
+ul{
+    background-color: lightgray;
+    padding: 15px;
+    width: 30%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    margin: 20px;
+    text-align: left;
+    
+}
+ol{
+    background-color: lightyellow;
+    padding: 15px;
+    width: 28%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    margin: 20px;
+    border: 20px solid lightblue;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    box-shadow: 10px 10px 5px gray;
+    text-align: left;
+}
